@@ -19,4 +19,9 @@
 # 依赖目录（如果将来添加）
 node_modules/
 venv/
+.venv/
 __pycache__/
+
+# 临时脚本和处理文件
+mask_qrcode.py
+*_masked.pdf
