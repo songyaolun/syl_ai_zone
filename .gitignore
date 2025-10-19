@@ -1,0 +1,22 @@
+# macOS 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 缩略图
+._*
+
+# 临时文件
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# 日志文件
+*.log
+
+# 依赖目录（如果将来添加）
+node_modules/
+venv/
+__pycache__/
